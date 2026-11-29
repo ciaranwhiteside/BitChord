@@ -9,6 +9,12 @@
         <exclude domain="sharedpref" path="bitchord_auth_plain.xml" />
         <exclude domain="sharedpref" path="bitchord_sources.xml" />
         <exclude domain="sharedpref" path="bitchord_sources_plain.xml" />
+        <!-- Current Keystore stores (KeystorePrefs); see backup_rules.xml. -->
+        <exclude domain="sharedpref" path="bitchord_auth_ks.xml" />
+        <exclude domain="sharedpref" path="bitchord_sources_ks.xml" />
+        <exclude domain="sharedpref" path="bitchord_tester_secure_ks.xml" />
+        <exclude domain="sharedpref" path="bitchord_addon_auth_secure_ks.xml" />
+        <exclude domain="sharedpref" path="bitchord_party_secret_ks.xml" />
         <!-- Tester code and addon token: credentials for this phone's owner
              (see AddonAuth); *_secure is encrypted, unsuffixed is legacy/fallback. -->
         <exclude domain="sharedpref" path="bitchord_tester.xml" />
@@ -34,6 +40,11 @@
         <exclude domain="sharedpref" path="bitchord_auth_plain.xml" />
         <exclude domain="sharedpref" path="bitchord_sources.xml" />
         <exclude domain="sharedpref" path="bitchord_sources_plain.xml" />
+        <exclude domain="sharedpref" path="bitchord_auth_ks.xml" />
+        <exclude domain="sharedpref" path="bitchord_sources_ks.xml" />
+        <exclude domain="sharedpref" path="bitchord_tester_secure_ks.xml" />
+        <exclude domain="sharedpref" path="bitchord_addon_auth_secure_ks.xml" />
+        <exclude domain="sharedpref" path="bitchord_party_secret_ks.xml" />
         <!-- Tester code and addon token: credentials for this phone's owner
              (see AddonAuth); *_secure is encrypted, unsuffixed is legacy/fallback. -->
         <exclude domain="sharedpref" path="bitchord_tester.xml" />

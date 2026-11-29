@@ -18,6 +18,12 @@ class CredentialBackupPolicyTest {
         "bitchord_listen_together.xml",
         "bitchord_party_secret.xml",
         "bitchord_party_secret_plain.xml",
+        // The Keystore stores EncryptedPrefs keeps in "${name}_ks".
+        "bitchord_auth_ks.xml",
+        "bitchord_sources_ks.xml",
+        "bitchord_tester_secure_ks.xml",
+        "bitchord_addon_auth_secure_ks.xml",
+        "bitchord_party_secret_ks.xml",
     )
 
     @Test

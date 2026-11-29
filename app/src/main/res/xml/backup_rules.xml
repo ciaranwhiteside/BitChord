@@ -3,16 +3,23 @@
    Auto-backup rules for Android 11 and older; data_extraction_rules.xml
    replaces these from Android 12.
 
-   The encrypted stores are excluded because their keysets are wrapped by an
-   Android Keystore key that never leaves the device: restored anywhere, they
-   can't be decrypted (see EncryptedPrefs). Their plain fallbacks are excluded
-   because they hold the same credentials in cleartext.
+   The encrypted stores are excluded because they are encrypted with Android
+   Keystore keys that never leave the device: restored anywhere, they can't be
+   decrypted (see EncryptedPrefs). Their plain fallbacks are excluded because
+   they hold the same credentials in cleartext.
 -->
 <full-backup-content>
     <exclude domain="sharedpref" path="bitchord_auth.xml" />
     <exclude domain="sharedpref" path="bitchord_auth_plain.xml" />
     <exclude domain="sharedpref" path="bitchord_sources.xml" />
     <exclude domain="sharedpref" path="bitchord_sources_plain.xml" />
+    <!-- The *_ks files are the current Keystore stores (KeystorePrefs); the
+         same names without it are the legacy files they migrate from. -->
+    <exclude domain="sharedpref" path="bitchord_auth_ks.xml" />
+    <exclude domain="sharedpref" path="bitchord_sources_ks.xml" />
+    <exclude domain="sharedpref" path="bitchord_tester_secure_ks.xml" />
+    <exclude domain="sharedpref" path="bitchord_addon_auth_secure_ks.xml" />
+    <exclude domain="sharedpref" path="bitchord_party_secret_ks.xml" />
     <!-- Addon token and tester code: credentials for this phone's owner
          (see AddonAuth). The *_secure files are the encrypted stores; the
          unsuffixed names are the legacy plain files they migrate from and the

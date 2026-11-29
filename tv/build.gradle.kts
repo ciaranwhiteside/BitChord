@@ -446,6 +446,8 @@ dependencies {
     implementation("org.mozilla:rhino-engine:1.8.1")
 
     // ---- Auth/session storage ----
+    // Only reads the old EncryptedSharedPreferences files once; see EncryptedPrefs.migrateLegacy.
+    // shortcut: kept for that one-time migration, drop it a few releases after it ships.
     implementation("androidx.security:security-crypto:1.1.0")
 
     // ---- JS module execution: QuickJS VM for style source plugins ----
