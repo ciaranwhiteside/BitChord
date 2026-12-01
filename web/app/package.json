@@ -16,7 +16,7 @@
     "@uimaxbai/am-lyrics": "^1.8.2",
     "bgutils-js": "^4.0.3",
     "essentia.js": "^0.1.3",
-    "googlevideo": "^4.1.1",
+    "googlevideo": "^5.0.1",
     "hls.js": "~1.6.19",
     "idb": "^8.0.4",
     "lucide-react": "^1.57.0",
