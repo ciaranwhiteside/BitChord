@@ -19,7 +19,7 @@ import org.jetbrains.kotlin.gradle.dsl.JvmTarget
  * grew. Compiling the module against the version the desktop actually
  * resolves keeps the compile-time link and the runtime link the same.
  */
-val cmp = "1.10.3"
+val cmp = "1.12.2"
 
 /** What the desktop graph resolves; see the comment above. */
 val CMP_DESKTOP =
@@ -71,7 +71,7 @@ kotlin {
             api("org.jetbrains.compose.foundation:foundation:$cmp")
             api("org.jetbrains.compose.animation:animation:$cmp")
             api("org.jetbrains.compose.ui:ui:$cmp")
-            api("org.jetbrains.compose.material3:material3:1.7.3")
+            api("org.jetbrains.compose.material3:material3:1.9.0")
             api("org.jetbrains.compose.material:material-icons-extended:1.7.3")
             api("org.jetbrains.compose.components:components-resources:$cmp")
             api("org.jetbrains.androidx.lifecycle:lifecycle-runtime-compose:2.8.4")
