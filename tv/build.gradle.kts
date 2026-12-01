@@ -468,7 +468,7 @@ dependencies {
     // ---- Google Drive backup ----
     // The TV compiles the phone's sources, which include
     // com.music.bitchord.data.backup.DriveAuth; same dependency as the phone.
-    implementation("com.google.android.gms:play-services-auth:21.3.0")
+    implementation("com.google.android.gms:play-services-auth:22.0.0")
 
     testImplementation("junit:junit:4.13.2")
     // A real HTTP server for the addon tests. The addon protocol is entirely
