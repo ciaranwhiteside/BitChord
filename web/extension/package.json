@@ -18,10 +18,10 @@
   },
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",
-    "@types/node": "^22.0.0",
+    "@types/node": "^22.20.7",
     "fflate": "0.8.3",
     "typescript": "^7.0.2",
-    "wxt": "^0.21.4"
+    "wxt": "^0.21.5"
   },
   "version": "0.4.4"
 }
