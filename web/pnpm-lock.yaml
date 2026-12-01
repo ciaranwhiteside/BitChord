@@ -214,8 +214,8 @@ importers:
         specifier: ^8.4.0
         version: 8.4.0(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       shaka-player:
-        specifier: ^4.16.52
-        version: 4.16.52
+        specifier: ^5.3.6
+        version: 5.3.6
       signalsmith-stretch:
         specifier: ^1.3.2
         version: 1.3.2
@@ -1500,8 +1500,8 @@ packages:
   scule@1.3.0:
     resolution: {integrity: sha512-6FtHJEvt+pVMIB9IBY+IcCJ6Z5f1iQnytgyfKMhDKgmzYG+TeH/wx1y3l27rshSbLiSanrR9ffZDrEsmjlQF2g==}
 
-  shaka-player@4.16.52:
-    resolution: {integrity: sha512-B56UZ0hAK16mLBjlzZ2FWZBREyh8hVDrDJnHYTP8pWKjmn2vgZMa6cb7ljkvZI1qHTz3v+zt2G3EXlzIqWn6zA==}
+  shaka-player@5.3.6:
+    resolution: {integrity: sha512-FP+pZ1ncSe9UAD6fzqDhEGcf8xENBm2nlS5dgpxjDjnYG/x6jMCg7FEg82NWdDRaSiwW26hF9WPKr0rqX4EIdA==}
     engines: {node: '>=18'}
 
   signalsmith-stretch@1.3.2:
@@ -2732,7 +2732,7 @@ snapshots:
 
   scule@1.3.0: {}
 
-  shaka-player@4.16.52: {}
+  shaka-player@5.3.6: {}
 
   signalsmith-stretch@1.3.2: {}
 
